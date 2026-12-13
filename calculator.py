@@ -17,3 +17,5 @@ if __name__ == "__main__":
     print("10 - 4 =", subtract(10, 4))
     print("5 * 6 =", multiply(5, 6))
     print("8 / 2 =", divide(8, 2))
+def power(a: float, b: float) -> float:
+    return a ** b
